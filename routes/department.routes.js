@@ -13,4 +13,4 @@ router.put('/edit/:id',updateDepartment) ;
 
 
 
-module.exports = router ; 
+module.exports = router ;
